@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Work Sans';
+    font-weight: normal;
+    font-size: 18px;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
+.video {
+    position: fixed;
+}   
+
+.mainInformation {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title1 {
+    font-size: 175px;
+    font-family: 'Rubik Doodle Shadow';
+    color: whitesmoke;
+}
+
+.button1:hover {
+    background: linear-gradient(6deg, rgba(123,79,215,1) 0%, rgba(228,100,11,1) 100%);
+}
+
+.button2:hover {
+    background: linear-gradient(0deg, rgba(149,34,195,1) 0%, rgba(253,45,45,1) 100%);
+}
+
+.button3:hover {
+    background: radial-gradient(circle, rgb(243, 122, 174) 0%, rgb(85, 129, 180) 100%);
+}
+
+.underTitle {
+    color:antiquewhite;
+    font-family: "Rubik Doodle Shadow";
+    font-size: 25px;
+}
+
+.buttons {
+    margin-top: 150px;
+    margin-left: 70px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.button1 {
+    cursor: pointer;
+    height: 80px;
+    width: 170px;
+    margin-right: 100px;
+    font-family: "Fira sans";
+    color:bisque;
+    border-radius: 10px;
+    font-size: 20px;
+    border: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: linear-gradient(90deg, rgba(255,113,0,1) 0%, rgba(121,9,9,1) 100%, rgba(255,255,255,1) 100%);
+}
+
+.button2 {
+    cursor: pointer;
+    height: 80px;
+    width: 170px;
+    margin-right: 100px;
+    font-family: "Fira sans";
+    color:bisque;
+    border-radius: 10px;
+    font-size: 20px;
+    border: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: linear-gradient(90deg, rgba(255,181,0,1) 0%, rgba(241,103,1,1) 30%, rgba(204,0,12,1) 57%, rgba(255,0,209,1) 100%);
+}
+
+.button3 {
+    cursor: pointer;
+    height: 80px;
+    width: 170px;
+    margin-right: 100px;
+    font-family: "Fira sans";
+    color:bisque;
+    border-radius: 10px;
+    font-size: 20px;
+    border: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: linear-gradient(6deg, rgba(123,79,215,1) 0%, rgba(228,11,150,1) 100%);
+}
+
+.svgLogo {
+    height: 50px;
+    width: 50 px;
+}
